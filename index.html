@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Break Chile - Portal de la Comunidad Breakdance</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%233B82F6' d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm-1-8h2v-4h-2v4zm0 6h2v-2h-2v2z'/%3E%3C/svg%3E" type="image/svg+xml">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f0f2f5; /* Light grey background */
+            color: #333;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            color: #1a202c; /* Darker text for headings */
+        }
+        .gradient-bg {
+            background: linear-gradient(to right, #3B82F6, #6366F1); /* Blue to Indigo */
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #3B82F6, #6366F1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-lg py-4 fixed w-full z-50">
+        <div class="container mx-auto flex justify-between items-center px-4 md:px-8">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="https://picsum.photos/seed/breaklogo/40/40" alt="Break Chile Logo" class="rounded-full">
+                <span class="text-2xl font-bold text-gradient">Break Chile</span>
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Inicio</a>
+                <a href="#noticias" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Noticias</a>
+                <a href="#eventos" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Eventos</a>
+                <a href="#historia" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Historia</a>
+                <a href="#comunidad" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Comunidad</a>
+            </nav>
+            <button id="menu-button" class="md:hidden text-gray-700 hover:text-blue-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-4 pt-2 pb-4 shadow-inner">
+            <nav class="flex flex-col space-y-2">
+                <a href="#inicio" class="block text-gray-700 hover:text-blue-600 font-medium transition duration-300 py-1">Inicio</a>
+                <a href="#noticias" class="block text-gray-700 hover:text-blue-600 font-medium transition duration-300 py-1">Noticias</a>
+                <a href="#eventos" class="block text-gray-700 hover:text-blue-600 font-medium transition duration-300 py-1">Eventos</a>
+                <a href="#historia" class="block text-gray-700 hover:text-blue-600 font-medium transition duration-300 py-1">Historia</a>
+                <a href="#comunidad" class="block text-gray-700 hover:text-blue-600 font-medium transition duration-300 py-1">Comunidad</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-20"> <!-- Padding to account for fixed header -->
+
+        <!-- Hero Section -->
+        <section id="inicio" class="relative bg-cover bg-center h-[60vh] md:h-[70vh] flex items-center justify-center text-white" style="background-image: url('https://picsum.photos/seed/breakdancehero/1920/1080');">
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            <div class="relative z-10 text-center px-4">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 drop-shadow-lg">
+                    El Pulso del Breakdance en Chile
+                </h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 drop-shadow-md">
+                    Tu portal definitivo para noticias, eventos, historia y la vibrante comunidad B-Boy y B-Girl en Chile.
+                </p>
+                <a href="#eventos" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    Explora Eventos Próximos
+                </a>
+            </div>
+        </section>
+
+        <!-- Noticias/Actualidad Section -->
+        <section id="noticias" class="py-16 bg-gradient-to-br from-blue-50 to-indigo-100">
+            <div class="container mx-auto px-4 md:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Últimas Noticias y Actualidad</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Noticia 1 -->
+                    <article class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://picsum.photos/seed/breaknews1/600/400" alt="Campeonato Nacional de Breakdance" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2 text-gray-900">Chile se Prepara para el Campeonato Nacional de Breakdance 2024</h3>
+                            <p class="text-gray-600 text-sm mb-4">20 de Julio, 2024</p>
+                            <p class="text-gray-700 leading-relaxed mb-4">La Federación Chilena de Danza Urbana anuncia las fechas y sedes para el evento más esperado del año. ¡Conoce a los jueces y los premios!</p>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Leer más &rarr;</a>
+                        </div>
+                    </article>
+                    <!-- Noticia 2 -->
+                    <article class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://picsum.photos/seed/breaknews2/600/400" alt="Taller de Fundamentos con B-Boy Legendario" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2 text-gray-900">Taller de Fundamentos con B-Boy "El Cóndor" en Santiago</h3>
+                            <p class="text-gray-600 text-sm mb-4">15 de Julio, 2024</p>
+                            <p class="text-gray-700 leading-relaxed mb-4">Una oportunidad única para aprender de uno de los pioneros del breakdance en Chile. Inscripciones abiertas por tiempo limitado.</p>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Leer más &rarr;</a>
+                        </div>
+                    </article>
+                    <!-- Noticia 3 -->
+                    <article class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                        <img src="https://picsum.photos/seed/breaknews3/600/400" alt="Entrevista a B-Girl Estrella Emergente" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2 text-gray-900">Entrevista Exclusiva: B-Girl "Fénix" Habla de su Ascenso</h3>
+                            <p class="text-gray-600 text-sm mb-4">10 de Julio, 2024</p>
+                            <p class="text-gray-700 leading-relaxed mb-4">Conoce la historia detrás de la nueva promesa del breakdance femenino chileno y sus aspiraciones olímpicas.</p>
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Leer más &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-block bg-gray-700 hover:bg-gray-800 text-white font-bold py-3 px-8 rounded-full shadow-md transition duration-300 transform hover:scale-105">
+                        Ver Todas las Noticias
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eventos Próximos Section -->
+        <section id="eventos" class="py-16 bg-white">
+            <div class="container mx-auto px-4 md:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Eventos Próximos</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Evento 1 -->
+                    <div class="bg-white rounded-xl shadow-lg border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                        <div class="bg-blue-100 text-blue-700 rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mb-4">
+                            <span class="block text-sm leading-none">AGO</span>
+                            <span class="block text-xl leading-none">10</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-900">Battle of the South</h3>
+                        <p class="text-gray-600 mb-2">Valdivia, Gimnasio Municipal</p>
+                        <p class="text-gray-700 leading-relaxed mb-4">Competencia 1vs1 y 2vs2. Abierto a todos los niveles. ¡Grandes premios!</p>
+                        <a href="#" class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-6 rounded-full transition duration-300">
+                            Más Info
+                        </a>
+                    </div>
+                    <!-- Evento 2 -->
+                    <div class="bg-white rounded-xl shadow-lg border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                        <div class="bg-indigo-100 text-indigo-700 rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mb-4">
+                            <span class="block text-sm leading-none">SEP</span>
+                            <span class="block text-xl leading-none">05</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-900">Workshop de Powermoves</h3>
+                        <p class="text-gray-600 mb-2">Concepción, Estudio de Danza Flow</p>
+                        <p class="text-gray-700 leading-relaxed mb-4">Taller intensivo con B-Boy "Huracán" para dominar los movimientos de poder.</p>
+                        <a href="#" class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-6 rounded-full transition duration-300">
+                            Más Info
+                        </a>
+                    </div>
+                    <!-- Evento 3 -->
+                    <div class="bg-white rounded-xl shadow-lg border border-gray-100 p-6 flex flex-col items-center text-center hover:shadow-xl transition-shadow duration-300">
+                        <div class="bg-green-100 text-green-700 rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mb-4">
+                            <span class="block text-sm leading-none">OCT</span>
+                            <span class="block text-xl leading-none">22</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-900">Cypher Kings Vol. 3</h3>
+                        <p class="text-gray-600 mb-2">Santiago, Parque O'Higgins</p>
+                        <p class="text-gray-700 leading-relaxed mb-4">Jam y cyphers abiertos para toda la comunidad. Música en vivo y buen ambiente.</p>
+                        <a href="#" class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-6 rounded-full transition duration-300">
+                            Más Info
+                        </a>
+                    </div>
+                </div>
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-block bg-gray-700 hover:bg-gray-800 text-white font-bold py-3 px-8 rounded-full shadow-md transition duration-300 transform hover:scale-105">
+                        Ver Calendario Completo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Historia del Breakdance en Chile Section (Long-form) -->
+        <section id="historia" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4 md:px-8 max-w-4xl">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">La Historia del Breakdance en Chile</h2>
+                <div class="prose prose-lg mx-auto text-gray-700 leading-relaxed">
+                    <p class="mb-6">El breakdance, o B-boying/B-girling, llegó a Chile a principios de los años 80, influenciado por la cultura hip-hop que emergía con fuerza desde Estados Unidos. Aunque inicialmente fue un fenómeno underground, rápidamente encontró eco en la juventud chilena, que vio en esta forma de expresión una vía para canalizar su energía y creatividad en un contexto social y político complejo.</p>
+
+                    <figure class="my-8">
+                        <img src="https://picsum.photos/seed/breakhistory1/800/500" alt="Primeros B-Boys en Chile" class="rounded-xl shadow-lg w-full">
+                        <figcaption class="text-center text-sm text-gray-500 mt-2">Los primeros crews chilenos experimentando con los movimientos en plazas públicas.</figcaption>
+                    </figure>
+
+                    <h3 class="text-3xl font-semibold mt-10 mb-4 text-gray-900">Los Primeros Pasos: Años 80 y 90</h3>
+                    <p class="mb-6">Durante los años 80, el breakdance se difundió principalmente a través de videos musicales y películas como "Breakin'" y "Beat Street", que llegaban de forma limitada al país. Los jóvenes chilenos, con ingenio y perseverancia, comenzaron a imitar y adaptar los movimientos, formando los primeros crews en barrios de Santiago y otras ciudades. Lugares como el Parque Forestal o la Plaza de Armas se convirtieron en puntos de encuentro donde se compartían pasos, se practicaba y se realizaban las primeras batallas informales.</p>
+                    <p class="mb-6">La década de los 90 vio una consolidación de la escena. Con la apertura cultural, el acceso a la música y la información se hizo más fácil. Surgieron crews icónicos que sentaron las bases para las generaciones futuras, desarrollando un estilo propio que mezclaba la técnica original con la identidad local. Se organizaron los primeros eventos a mayor escala, aunque aún con recursos limitados, lo que demostraba la pasión inquebrantable de la comunidad.</p>
+
+                    <figure class="my-8">
+                        <img src="https://picsum.photos/seed/breakhistory2/800/500" alt="Breakdance en los 90s en Chile" class="rounded-xl shadow-lg w-full">
+                        <figcaption class="text-center text-sm text-gray-500 mt-2">Una batalla de breakdance en un evento comunitario de los años 90.</figcaption>
+                    </figure>
+
+                    <h3 class="text-3xl font-semibold mt-10 mb-4 text-gray-900">El Nuevo Milenio: Crecimiento y Reconocimiento</h3>
+                    <p class="mb-6">Con la llegada del nuevo milenio, el breakdance chileno experimentó un crecimiento exponencial. La globalización y el internet permitieron a los B-Boys y B-Girls chilenos conectar con la escena internacional, aprender nuevas técnicas y estilos, y participar en competencias de mayor envergadura. Festivales de cultura urbana y eventos patrocinados comenzaron a dar mayor visibilidad al breakdance, atrayendo a nuevos talentos y consolidando a los veteranos.</p>
+                    <p class="mb-6">Hoy en día, el breakdance en Chile es una disciplina reconocida, con escuelas, talleres y una activa agenda de eventos a lo largo del país. La inclusión del breakdance como deporte olímpico ha abierto nuevas puertas y ha generado un renovado interés, impulsando a muchos a profesionalizar su arte. La comunidad sigue siendo un pilar fundamental, fomentando la camaradería, el respeto y la constante evolución de este arte urbano.</p>
+
+                    <figure class="my-8">
+                        <img src="https://picsum.photos/seed/breakhistory3/800/500" alt="Breakdance moderno en Chile" class="rounded-xl shadow-lg w-full">
+                        <figcaption class="text-center text-sm text-gray-500 mt-2">La escena actual del breakdance chileno, vibrante y llena de talento.</figcaption>
+                    </figure>
+
+                    <p class="mb-6">Desde sus humildes inicios en las calles hasta los escenarios internacionales, el breakdance chileno ha demostrado una resiliencia y una pasión inigualables. Es una historia de autoexpresión, comunidad y la búsqueda constante de la excelencia en el movimiento.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- B-Boys/B-Girls Destacados Section -->
+        <section id="destacados" class="py-16 bg-gradient-to-br from-indigo-50 to-blue-100">
+            <div class="container mx-auto px-4 md:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">B-Boys y B-Girls Destacados</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Destacado 1 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 text-center">
+                        <img src="https://picsum.photos/seed/bboy1/150/150" alt="B-Boy El Cóndor" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-blue-500">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">B-Boy "El Cóndor"</h3>
+                        <p class="text-gray-600 mb-4">Pionero y maestro, conocido por su estilo fluido y su legado en la enseñanza.</p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Ver Perfil &rarr;</a>
+                    </div>
+                    <!-- Destacado 2 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 text-center">
+                        <img src="https://picsum.photos/seed/bgirl1/150/150" alt="B-Girl Fénix" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-indigo-500">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">B-Girl "Fénix"</h3>
+                        <p class="text-gray-600 mb-4">La nueva generación, destacada por su energía y movimientos innovadores.</p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Ver Perfil &rarr;</a>
+                    </div>
+                    <!-- Destacado 3 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 text-center">
+                        <img src="https://picsum.photos/seed/bboy2/150/150" alt="B-Boy Kraken" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-green-500">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">B-Boy "Kraken"</h3>
+                        <p class="text-gray-600 mb-4">Maestro de los powermoves, conocido por su fuerza y control impecable.</p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Ver Perfil &rarr;</a>
+                    </div>
+                    <!-- Destacado 4 -->
+                    <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 text-center">
+                        <img src="https://picsum.photos/seed/bgirl2/150/150" alt="B-Girl Aurora" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-purple-500">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">B-Girl "Aurora"</h3>
+                        <p class="text-gray-600 mb-4">Conocida por su musicalidad y su capacidad para contar historias con su baile.</p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Ver Perfil &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Comunidad Section -->
+        <section id="comunidad" class="py-16 bg-blue-600 text-white">
+            <div class="container mx-auto px-4 md:px-8 text-center">
+                <h2 class="text-4xl font-bold mb-6">Únete a la Comunidad Break Chile</h2>
+                <p class="text-lg mb-8 max-w-2xl mx-auto">
+                    ¿Eres B-Boy, B-Girl, organizador de eventos o simplemente un entusiasta? Conéctate con nosotros y sé parte del movimiento.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-6">
+                    <a href="#" class="inline-block bg-white text-blue-600 hover:bg-gray-100 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                        Registra tu Evento
+                    </a>
+                    <a href="#" class="inline-block bg-blue-800 hover:bg-blue-900 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                        Contáctanos
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10">
+        <div class="container mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            <div>
+                <h3 class="text-xl font-bold mb-4 text-white">Break Chile</h3>
+                <p class="text-sm">Tu portal informativo para la comunidad del breakdance en Chile.</p>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-4 text-white">Enlaces Rápidos</h3>
+                <ul class="space-y-2">
+                    <li><a href="#noticias" class="hover:text-blue-400 transition-colors duration-300">Noticias</a></li>
+                    <li><a href="#eventos" class="hover:text-blue-400 transition-colors duration-300">Eventos</a></li>
+                    <li><a href="#historia" class="hover:text-blue-400 transition-colors duration-300">Historia</a></li>
+                    <li><a href="#comunidad" class="hover:text-blue-400 transition-colors duration-300">Comunidad</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-4 text-white">Síguenos</h3>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.776-3.89 1.094 0 2.24.195 2.24.195v2.46h-1.26c-1.248 0-1.628.772-1.628 1.563V12h2.773l-.443 2.89h-2.33V22C17.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.715.056 8.081.322 11.285 3.468 11.605 11.605.043.93.056 1.286.056 3.715 0 2.43-.013 2.784-.056 3.715-.322 8.081-3.468 11.285-11.605 11.605-.93.043-1.286.056-3.715.056-2.43 0-2.784-.013-3.715-.056-8.081-.322-11.285-3.468-11.605-11.605-.043-.93-.056-1.286-.056-3.715 0-2.43.013-2.784.056-3.715.322-8.081 3.468-11.285 11.605-11.605.93-.043 1.286-.056 3.715-.056zm-.007 10.016c-2.324 0-4.212 1.89-4.212 4.212s1.888 4.212 4.212 4.212 4.212-1.89 4.212-4.212-1.888-4.212-4.212-4.212zm0 7.02c-1.54 0-2.808-1.268-2.808-2.808s1.268-2.808 2.808-2.808 2.808 1.268 2.808 2.808-1.268 2.808-2.808 2.808zm5.337-11.366c-.955 0-1.807.767-1.807 1.722s.852 1.722 1.807 1.722 1.807-.767 1.807-1.722-.852-1.722-1.807-1.722z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.611 10.23c.112-.618.112-1.246 0-1.864-.112-.618-.336-1.236-.672-1.854-.336-.618-.784-1.236-1.344-1.854-.56-.618-1.232-1.236-2.016-1.854-1.568-1.236-3.472-1.854-5.712-1.854-2.24 0-4.144.618-5.712 1.854-1.568 1.236-2.8 2.472-3.728 3.708-.928 1.236-1.488 2.472-1.68 3.708-.192 1.236-.192 2.472 0 3.708.192 1.236.752 2.472 1.68 3.708.928 1.236 2.16 2.472 3.728 3.708 1.568 1.236 3.472 1.854 5.712 1.854 2.24 0 4.144-.618 5.712-1.854 1.568-1.236 2.8-2.472 3.728-3.708.928-1.236 1.488-2.472 1.68-3.708.192-1.236.192-2.472 0-3.708zM9.6 16.8V7.2l6.4 4.8-6.4 4.8z" /></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 border-t border-gray-700 pt-6 text-center text-sm">
+            &copy; 2024 Break Chile. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu Toggle -->
+    <script>
+        document.getElementById('menu-button').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
